@@ -51,6 +51,7 @@ dl.facts dd { margin: 0; }
 .map b, .map span { display: block; }
 .map span { font-size: 0.8125rem; }
 .map-label { margin: 1rem 0 0.4rem; font-weight: 600; }
+.map .ongoing { grid-column: 6 / -1; }
 .model { background: var(--model); }
 .texture { background: var(--texture); }
 .engine { background: var(--engine); }
@@ -66,6 +67,6 @@ td.num { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 6
 @media (max-width: 44rem) {
   main.wrap { padding-top: 2.25rem; }
   .map { grid-template-columns: 1fr; }
-  .map li { grid-column: auto; display: flex; justify-content: space-between; gap: 1rem; }
+  .map li, .map .ongoing { grid-column: auto; display: flex; justify-content: space-between; gap: 1rem; }
   .map span { white-space: nowrap; }
 }
